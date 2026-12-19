@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "https://thenandyal-general-about-us.pages.dev/contact-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/index.html",
+      "destination": "https://thenandyal-general-about-us.pages.dev/contact-us",
+      "statusCode": 301
+    }
+  ]
+}
